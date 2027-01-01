@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ICUS · Water-surface measurement</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+  <script defer src="/canvas.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><strong>ICUS</strong><span>Water-surface measurement</span></div>
+    <nav aria-label="Workspace">
+      <button data-page="calibration" aria-pressed="true">Calibration</button>
+      <button data-page="flow" aria-pressed="false">Flow velocity</button>
+      <button data-page="output" aria-pressed="false">Output</button>
+    </nav>
+    <button id="open">Open media</button>
+  </header>
+  <main>
+    <section id="canvas-area" aria-label="Media and annotations">
+      <div class="media-bar"><strong id="media-name">Reference view</strong><label><input type="checkbox" id="grid"> 1 m grid</label><label><input type="checkbox" id="horizon" checked> Horizon</label></div>
+      <div id="stage">
+        <div id="raster" hidden><video id="video" muted playsinline preload="auto" tabindex="-1" hidden></video><img id="still" alt="Reference image" hidden><canvas id="overlay" aria-label="Draw observations on the reference frame"></canvas></div>
+        <p id="empty">Open a fixed-view video or still image.</p>
+      </div>
+      <div id="playback" hidden>
+        <button id="play" aria-label="Play">▶</button><button id="prev" aria-label="Previous frame">‹</button><button id="next" aria-label="Next frame">›</button>
+        <input id="seek" aria-label="Frame" type="range" min="0" value="0"><output id="frame"></output>
+      </div>
+      <section id="sti" hidden>
+        <div class="sti-head"><h2>Space–time image</h2><label><input type="checkbox" id="enhance"> Enhance contrast</label></div>
+        <div id="plot-host">
+          <span class="y-axis">Time (s) ↓</span><canvas id="plot" aria-label="Click two endpoints on a streak"></canvas>
+          <output id="time-start" class="time-start"></output><output id="time-end" class="time-end"></output>
+          <output id="dist-start" class="dist-start">0</output><span class="x-axis">Distance from first endpoint (m) →</span><output id="dist-end" class="dist-end"></output>
+        </div>
+        <p id="sti-message">Click the two endpoints of one visible streak.</p>
+      </section>
+    </section>
+    <aside id="panel" aria-label="Measurement controls">
+      <section id="calibration" class="page">
+        <h1>Calibration</h1>
+        <fieldset id="cal-tools" disabled>
+          <legend>Structural edges</legend>
+          <div class="actions"><button data-tool="vertical">Vertical edge</button><button data-tool="horizontal">Horizontal edge</button></div>
+          <div class="group-row"><label>Horizontal group <select id="groups"></select></label><button id="add-group">Add group</button></div>
+          <p class="muted" id="group-rule">One group = horizontal edges on one wall face of one building. Do not mix edges from different buildings, or from a guardrail and a building, even if they look parallel.</p>
+          <div id="edges"></div>
+          <fieldset>
+            <legend>Waterline baseline</legend>
+            <div class="actions"><button data-tool="baseA">Set first point</button><button data-tool="baseB">Set second point</button></div>
+            <p id="baseline-state"></p>
+            <label>Length (m) <input id="baseline-length" type="number" min="0.000001" step="any"></label>
+          </fieldset>
+          <details>
+            <summary>Principal point and uncertainties</summary>
+            <div class="fields">
+              <label>Principal point u (px) <input id="center-x" type="number" step="any"></label>
+              <label>Principal point v (px) <input id="center-y" type="number" step="any"></label>
+              <label>Image reading SD (px) <input id="pixel-sd" type="number" min="0.000001" step="any" value="1"></label>
+              <label>Baseline length SD (m) <input id="base-sd" type="number" min="0.000001" step="any" value="0.02"></label>
+              <label>Horizontal group tilt SD (°) <input id="tilt-sd" type="number" min="0" step="any" value="0.5"></label>
+            </div>
+          </details>
+          <button class="primary" id="calibrate">Run calibration</button>
+        </fieldset>
+        <div id="solution"></div>
+      </section>
+      <section id="flow" class="page" hidden>
+        <h1>Flow velocity</h1>
+        <fieldset id="flow-tools" disabled>
+          <legend>Inspection lines</legend>
+          <button data-tool="line">Draw inspection line</button>
+          <div id="lines"></div>
+          <p class="muted">The 5% and 10% decisions include the three calibration checks and the line’s relative length SD.</p>
+          <fieldset>
+            <legend>Frame range</legend>
+            <div class="fields"><label>First <input id="start" type="number" min="1" step="1"></label><label>Last <input id="end" type="number" min="1" step="1"></label></div>
+          </fieldset>
+          <button class="primary" id="make-sti">Create space–time image</button>
+          <div id="readings"></div>
+        </fieldset>
+      </section>
+      <section id="output" class="page" hidden>
+        <h1>Output</h1>
+        <p>Save the v2 project and measurement CSV in the workspace beside the media.</p>
+        <button class="primary" id="save" disabled>Save project and CSV</button>
+        <p id="output-path"></p>
+      </section>
+      <p id="status" role="status" aria-live="polite"></p>
+    </aside>
+  </main>
+  <footer id="citation" aria-label="Cite the software and paper"></footer>
+  <dialog id="picker">
+    <form id="path-form">
+      <h2>Open media</h2>
+      <label>Video or image path <input id="path" type="text" required placeholder="Absolute path to the local file"></label>
+      <label>Initial project path (optional) <input id="project-path" type="text" placeholder="Use if the project is stored separately"></label>
+      <div class="actions"><button type="button" id="cancel-open">Cancel</button><button type="submit" class="primary">Open</button></div>
+      <p id="open-error" role="alert"></p>
+    </form>
+  </dialog>
+</body>
+</html>

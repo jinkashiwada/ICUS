@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icus"
+version = "1.0.0"
+description = "Metric water-surface calibration from urban video observations"
+authors = [{name = "Jin Kashiwada", email = "jin.kashiwada@rs.tus.ac.jp"}]
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = ["numpy", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

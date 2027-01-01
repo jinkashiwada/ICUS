@@ -1,0 +1,307 @@
+{
+  "schema": "gcp-stiv-1",
+  "mediaKind": "video",
+  "video": {
+    "id": "generated-at-open",
+    "name": "example.mp4",
+    "width": 1920,
+    "height": 1080,
+    "frameCount": 120
+  },
+  "points": [
+    {
+      "id": "C",
+      "number": 1,
+      "frame": 0,
+      "xy": [
+        1247.0923088691534,
+        417.49723375328074
+      ]
+    },
+    {
+      "id": "D",
+      "number": 2,
+      "frame": 0,
+      "xy": [
+        927.0920390351117,
+        383.6773751047769
+      ]
+    }
+  ],
+  "scales": [],
+  "pointPair": [
+    "C",
+    "D"
+  ],
+  "lines": [
+    {
+      "id": "line-1",
+      "number": 1,
+      "frame": 0,
+      "a": [
+        1074.045972238699,
+        487.0641232100353
+      ],
+      "b": [
+        588.0642737704849,
+        422.8953973408222
+      ],
+      "conversion": "water",
+      "slopes": []
+    }
+  ],
+  "start": 0,
+  "end": 119,
+  "velocityMode": "water",
+  "velocityScale": null,
+  "results": [],
+  "samplingVersion": 2,
+  "water": {
+    "version": 1,
+    "options": {
+      "baselineA": "C",
+      "baselineB": "D",
+      "baselineLengthM": 4.0,
+      "baselineSdM": 0.02,
+      "readingSdPx": 1.0,
+      "tiltSdDeg": 0.5
+    },
+    "marks": [
+      {
+        "id": "W1.corner1",
+        "number": 1,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            152.69657043275913,
+            483.4071520565537
+          ],
+          [
+            75.26947733748123,
+            5.07369023999919
+          ]
+        ]
+      },
+      {
+        "id": "E0.corner3",
+        "number": 2,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1709.7859774069912,
+            407.2125100429272
+          ],
+          [
+            1768.9452359118748,
+            8.196601653241316
+          ]
+        ]
+      },
+      {
+        "id": "pole_0.side",
+        "number": 3,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1658.095304943512,
+            420.75884737850555
+          ],
+          [
+            1714.9679485213078,
+            9.885507345374046
+          ]
+        ]
+      },
+      {
+        "id": "E1.corner0",
+        "number": 4,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1248.5778198278892,
+            391.4111205218206
+          ],
+          [
+            1270.796335803425,
+            1.2458914035931767
+          ]
+        ]
+      },
+      {
+        "id": "E2.corner0",
+        "number": 5,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            796.8955590695249,
+            349.768819050107
+          ],
+          [
+            785.8743444686818,
+            2.877494056941428
+          ]
+        ]
+      },
+      {
+        "id": "E6.corner3",
+        "number": 6,
+        "kind": "edge",
+        "role": "vertical",
+        "parallel": false,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1588.1155885963767,
+            332.7461576202179
+          ],
+          [
+            1628.530192559398,
+            2.6110891566263374
+          ]
+        ]
+      },
+      {
+        "id": "E2.00.b1_bottom",
+        "number": 7,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            781.8837683766384,
+            340.07907287327004
+          ],
+          [
+            480.52428873009677,
+            322.64939790585373
+          ]
+        ],
+        "horizontal_group": "Wall 1"
+      },
+      {
+        "id": "E2.00.b2_top",
+        "number": 8,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            770.3822451242912,
+            8.038955385151985
+          ],
+          [
+            454.83458824453066,
+            46.69511988277872
+          ]
+        ],
+        "horizontal_group": "Wall 1"
+      },
+      {
+        "id": "E3.00.b1_bottom",
+        "number": 9,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            334.90734589965314,
+            316.32006057857365
+          ],
+          [
+            210.01808325532056,
+            304.57648226008746
+          ]
+        ],
+        "horizontal_group": "Wall 2"
+      },
+      {
+        "id": "E3.00.b2_top",
+        "number": 10,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            303.8939627828444,
+            60.533464285233826
+          ],
+          [
+            178.28000564255095,
+            85.93432790382482
+          ]
+        ],
+        "horizontal_group": "Wall 2"
+      },
+      {
+        "id": "E7.10.b1_bottom",
+        "number": 11,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1457.6106659446327,
+            308.3745671595504
+          ],
+          [
+            1566.1778416264635,
+            296.41182315304803
+          ]
+        ],
+        "horizontal_group": "Wall 3"
+      },
+      {
+        "id": "E7.10.b2_top",
+        "number": 12,
+        "kind": "edge",
+        "role": "horizontal",
+        "parallel": true,
+        "enabled": true,
+        "frame": 0,
+        "points": [
+          [
+            1479.8756032056099,
+            77.7580109848192
+          ],
+          [
+            1588.8227845686147,
+            103.3867352685607
+          ]
+        ],
+        "horizontal_group": "Wall 3"
+      }
+    ],
+    "result": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "view": "main",
+  "vertical_set": "V6",
+  "horizontal_set": "H7",
+  "baseline_set": "B2",
+  "focal_px": 1228.7439669053554,
+  "height_m": 1.6500000000000001,
+  "length_m": 5.0,
+  "velocity_m_s": 1.0,
+  "frame_width": 1920,
+  "frame_height": 1080,
+  "frame_count": 120,
+  "fps": 30,
+  "baseline_m": 4.0,
+  "baseline_point_ids": [
+    "C",
+    "D"
+  ],
+  "line_world_m": [
+    [
+      0.0,
+      -2.0,
+      0.7
+    ],
+    [
+      0.0,
+      3.0,
+      0.7
+    ]
+  ],
+  "line_image_px": [
+    [
+      1074.045972238699,
+      487.0641232100353
+    ],
+    [
+      588.0642737704849,
+      422.8953973408222
+    ]
+  ],
+  "tracking_example": {
+    "crest_y_at_zero_m": -1.55,
+    "frames_zero_based": [
+      15,
+      90
+    ],
+    "distance_from_line_start_m": [
+      0.95,
+      3.45
+    ]
+  }
+}

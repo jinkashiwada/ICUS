@@ -1,0 +1,62 @@
+{
+  "focal_by_group": {
+    "N": {
+      "index": 0,
+      "focal_px": 863.4003259476098,
+      "nominal_sd_px": 98.44571449088576,
+      "expanded_sd_px": 98.44571449088576,
+      "relative_sd_pct": 11.402093737089851,
+      "bound": "",
+      "search_min_px": 100,
+      "search_max_px": 10000
+    },
+    "P1": {
+      "index": 169,
+      "focal_px": 897.4250668568548,
+      "nominal_sd_px": 110.63419295563281,
+      "expanded_sd_px": 110.63419295563281,
+      "relative_sd_pct": 12.327958850438451,
+      "bound": "",
+      "search_min_px": 100,
+      "search_max_px": 10000
+    },
+    "P2": {
+      "index": 170,
+      "focal_px": 1029.415462663737,
+      "nominal_sd_px": 118.0930473654599,
+      "expanded_sd_px": 118.0930473654599,
+      "relative_sd_pct": 11.471854819421488,
+      "bound": "",
+      "search_min_px": 100,
+      "search_max_px": 10000
+    },
+    "S1": {
+      "index": 171,
+      "focal_px": 1222.7058385505668,
+      "nominal_sd_px": 298.25004696383866,
+      "expanded_sd_px": 298.25004696383866,
+      "relative_sd_pct": 24.392624747534818,
+      "bound": "",
+      "search_min_px": 100,
+      "search_max_px": 10000
+    },
+    "S2": {
+      "index": 172,
+      "focal_px": 1083.8209630347699,
+      "nominal_sd_px": 238.51683200708598,
+      "expanded_sd_px": 238.51683200708598,
+      "relative_sd_pct": 22.007032539693935,
+      "bound": "",
+      "search_min_px": 100,
+      "search_max_px": 10000
+    }
+  },
+  "height_common_m": 1.1063458477789094,
+  "height_common_nominal_sd_m": 0.20863976704690346,
+  "rank": 173,
+  "df": 97,
+  "residual_count": 270,
+  "residual_sum_squares": 90.90753053262725,
+  "n_seeds_same": 4,
+  "seed_focal_px": 1500
+}

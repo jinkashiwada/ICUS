@@ -1,0 +1,9 @@
+clip,scene,local_reference_frame,public_reference_frame,public_pts_ms,transform
+RF155,P1,0,0,0,M4
+RF230,S1,21,161,5372,M4
+RF250,P2,33,221,7374,M4
+RF380,N,62,610,20354,M3
+RF440,P1,31,790,26360,M4
+RF510,P2,33,1000,33366,M4
+RF590,S2,6,1240,41375,M2
+RF670,N,51,1480,49383,M4
